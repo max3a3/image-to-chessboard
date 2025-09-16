@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+  
+  <script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.pubnation.com/tags/b6aac55f-e1bc-4b99-95ca-068b261de85f.js"></script>
+
+
+  <!-- Google AdSense Advertisement -->
+    
+
+  <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R7WQS48177"></script>
+    <script>
+      // window.dataLayer = window.dataLayer || [];
+      // function gtag(){dataLayer.push(arguments);}
+      // gtag('js', new Date());
+      //
+      // gtag('config', 'G-R7WQS48177');
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Free tool to convert chessboard images into FEN strings and set up the board position. Detects piece positions from images for accurate game analysis.">
+    <meta name="yandex-verification" content="62a37a28feb406d3" />
+    <link rel="alternate" hreflang="en" href="https://onlinequicktool.com/image-to-chessboard/" />
+    <link rel="alternate" hreflang="x-default" href="https://onlinequicktool.com/image-to-chessboard/" />
+    <meta name="google" content="notranslate" id="notranslate" class="notranslate" />
+    <meta name="language" content="English" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://onlinequicktool.com/image-to-chessboard/">
+    <meta property="og:title" content="Image to Chessboard">
+    <meta property="og:description" content="Free tool to convert chessboard images into FEN strings and set up the board position. Detects piece positions from images for accurate game analysis.">
+    <meta property="og:image" content="https://cdn.jsdelivr.net/gh/anandjoshi91/cdn-assets@main/socialmedia/chess/chess.jpg">
+    <meta property="fb:page_id" content="61572458152777">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://onlinequicktool.com/image-to-chessboard/">
+    <meta name="twitter:title" content="Image to Chessboard">
+    <meta name="twitter:description" content="Free tool to convert chessboard images into FEN strings and set up the board position. Detects piece positions from images for accurate game analysis.">
+    <meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/anandjoshi91/cdn-assets@main/socialmedia/chess/chess.jpg">
+    <meta name="twitter:site" content="@onlinequicktool">
+    
+    <link rel="canonical" href="https://onlinequicktool.com/image-to-chessboard/" />
+    <title>Image to Chessboard</title>
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="/assets/css/style.css" rel="stylesheet" />
+    
+    <style>
+      /* Styling for AddToAny buttons */
+      .a2a_kit {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      
+      /* Responsive styling for share buttons */
+      @media (max-width: 576px) {
+        .a2a_kit.a2a_default_style {
+          gap: 5px;
+        }
+        .a2a_kit.a2a_default_style a {
+          transform: scale(0.8);
+          margin: -2px;
+        }
+        .share-title {
+          font-size: 0.95rem;
+          margin-bottom: 0.3rem;
+        }
+      }
+      
+      /* Ad container styling */
+      .ad-container {
+        margin: 1.5rem 0;
+        text-align: center;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    
+    
+      <!-- Fixed Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"><i class="fas fa-home"></i> Home</a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/tools/"><i class="fas fa-tools"></i> Tools</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/games/"><i class="fas fa-gamepad"></i> Games</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/chess/"><i class="fas fa-chess"></i> Chess</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/about/"><i class="fas fa-book"></i> About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/contact/"><i class="fas fa-address-card"></i> Contact</a>
+        </li>
+        
+        <!-- Language Dropdown - Using notranslate class to prevent translation -->
+        <li class="nav-item dropdown notranslate">
+          <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fas fa-language"></i> <span id="currentLanguage">Language</span>
+          </a>
+        <ul class="dropdown-menu dropdown-menu-end notranslate" aria-labelledby="languageDropdown">
+          <li><button class="dropdown-item" onclick="doGTranslate('en|en')">English</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|zh-CN')">中文 (Chinese)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|hi')">हिन्दी (Hindi)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|es')">Español (Spanish)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|fr')">Français (French)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|ar')">العربية (Arabic)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|bn')">বাংলা (Bengali)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|ru')">Русский (Russian)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|pt')">Português (Portuguese)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|id')">Bahasa Indonesia (Indonesian)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|ur')">اردو (Urdu)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|de')">Deutsch (German)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|ja')">日本語 (Japanese)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|sw')">Kiswahili (Swahili)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|tr')">Türkçe (Turkish)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|ko')">한국어 (Korean)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|it')">Italiano (Italian)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|vi')">Tiếng Việt (Vietnamese)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|ta')">தமிழ் (Tamil)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|pl')">Polski (Polish)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|gu')">ગુજરાતી (Gujarati)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|mr')">मराठी (Marathi)</button></li>
+          <li><button class="dropdown-item" onclick="doGTranslate('en|tl')">Filipino (Filipino)</button></li>
+        </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Add this immediately after your navbar -->
+<div class="pt-5 mt-2"></div>
+
+<!-- GTranslate: Direct method - more reliable than Google Translate Element -->
+<div id="google_translate_element" style="display:none"></div>
+
+<script type="text/javascript">
+/* <![CDATA[ */
+// Initialize translation with error handling
+function initTranslation() {
+  try {
+    // Create script element and load Google Translate asynchronously
+    var gtScript = document.createElement('script');
+    gtScript.type = 'text/javascript';
+    gtScript.async = true;
+    gtScript.src = '//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit&hl=en';
+    gtScript.onerror = function() {
+      console.log('Google Translate failed to load');
+      // Hide the language dropdown if translation fails
+      var dropdown = document.getElementById('languageDropdownContainer');
+      if (dropdown) dropdown.style.display = 'none';
+    };
+    document.body.appendChild(gtScript);
+  } catch (e) {
+    console.log('Error initializing translation:', e);
+  }
+}
+
+function googleTranslateElementInit() {
+  try {
+    new google.translate.TranslateElement({
+      pageLanguage: 'en',
+      autoDisplay: false
+    }, 'google_translate_element');
+  } catch (e) {
+    console.log('Error in Google Translate initialization:', e);
+  }
+}
+/* ]]> */
+</script>
+
+<script type="text/javascript">
+/* <![CDATA[ */
+function doGTranslate(lang_pair) {
+  try {
+    // Update dropdown display
+    var langText = document.querySelector(`.dropdown-item[onclick="doGTranslate('${lang_pair}')"]`).textContent;
+    document.getElementById('currentLanguage').textContent = langText;
+    
+    // Parse the language pair
+    var lang = lang_pair.split('|')[1];
+    
+    // Clear existing cookies first
+    document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+    document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=.' + document.domain;
+    
+    if (lang !== 'en') {
+      // Only set new cookie for non-English languages
+      var now = new Date();
+      var time = now.getTime();
+      var expireTime = time + 1000*3600*24*365;
+      now.setTime(expireTime);
+      document.cookie = 'googtrans=/en/'+lang+'; expires='+now.toGMTString()+'; path=/';
+    }
+    
+    // Refresh the page to apply translation
+    setTimeout(function() {
+      location.reload();
+    }, 100);
+  } catch (e) {
+    console.log('Translation error:', e);
+  }
+}
+
+// Set the current language on page load
+document.addEventListener('DOMContentLoaded', function() {
+  try {
+    var match = document.cookie.match(new RegExp('(?:^|; )googtrans=([^;]*)'));
+    if (match) {
+      var lang = match[1].split('/')[2];
+      if (lang) {
+        var selector = `.dropdown-item[onclick="doGTranslate('en|${lang}')"]`;
+        var element = document.querySelector(selector);
+        if (element) {
+          document.getElementById('currentLanguage').textContent = element.textContent;
+        }
+      }
+    }
+    
+    // Remove Google's top bar
+    var removeTopBar = function() {
+      try {
+        var topBar = document.getElementsByTagName('body')[0];
+        if (topBar && topBar.style.top) {
+          topBar.style.top = '';
+        }
+        var bannerFrame = document.querySelector('.goog-te-banner-frame');
+        if (bannerFrame) {
+          bannerFrame.style.display = 'none';
+        }
+      } catch (e) {
+        // Silently fail
+      }
+    };
+    
+    // Run initially
+    removeTopBar();
+    
+    // Initialize the translation system
+    initTranslation();
+  } catch (e) {
+    console.log('Error setting up translation:', e);
+  }
+});
+/* ]]> */
+</script>
+
+<style>
+body {
+  top: 0 !important;
+  position: static !important;
+}
+
+.goog-te-banner-frame {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+.skiptranslate {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+.goog-te-gadget {
+  display: none !important;
+}
+
+/* Make dropdown menu scrollable if needed */
+.dropdown-menu {
+  max-height: 400px;
+  overflow-y: auto;
+}
+</style>
+    
+
+    <main>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.css">
+
+<!-- Added CSS for bordered image preview -->
+<style>
+  .bordered {
+    border: 1px solid black;
+  }
+</style>
+
+<div class="container mt-3">
+  <div class="row">
+    <div class="col text-center">
+      <h1>Image to Chessboard</h1>
+        <p>
+          Upload a 2D chess board image 
+          <a href="/chess-next-move/?fen=r1bqkbnr%2Fpppp1ppp%2F2n5%2F4p3%2F3P4%2F5N2%2FPPP1PPPP%2FRNBQKB1R%20w%20KQkq%20-%200%201" target="_blank">(example)</a> 
+          to generate its FEN string and set up the board online.
+        </p>
+        <p class="text-muted">
+          This is an experimental tool and may not be 100% accurate. Try cropping or uploading a higher-quality image. Check Info and Logs after clicking "Set up board" for details and feedback.
+        </p>
+    </div>
+  </div>
+
+  <!-- File upload section with improved styling -->
+  <div class="row mb-3">
+    <div class="col text-center">
+      <input type="file" id="imageUpload" accept="image/*" class="form-control" />
+    </div>
+  </div>
+
+  <!-- Image preview (hidden by default) -->
+  <div class="row mb-3">
+    <div class="col text-center">
+      <img id="imagePreview" src="" alt="" class="img-fluid mx-auto d-block" style="max-height: 300px; display: none;">
+      <div class="mt-2">
+        <button id="processImageBtn" class="btn btn-primary" disabled>Set up board</button>
+        <button id="logsBtn" class="btn btn-warning ms-2" style="display: none;">Logs</button>
+        <button id="infoBtn" class="btn btn-info ms-2">Info</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chessboard container -->
+  <div class="row mb-3">
+    <div class="col text-center">
+      <div id="board" style="width: 400px; margin: 0 auto;" class="notranslate"></div>
+    </div>
+  </div>
+
+  <div class="alert alert-info mt-3 text-center">
+    Manually adjust the board by adding or removing pieces <strong>as needed</strong>.
+  </div>
+
+  <!-- FEN string display -->
+  <div class="row mb-3">
+    <div class="col text-center">
+      <label for="fenString" class="form-label">FEN:</label>
+      <input type="text" id="fenString" class="form-control" readonly style="max-width:600px; margin: 0 auto;">
+    </div>
+  </div>
+
+  <!-- Analyse Button -->
+  <div class="row mb-3">
+    <div class="col text-center">
+      <button id="analyseBtn" class="btn btn-secondary">Analyze</button>
+      <button id="makePuzzleBtn" class="btn btn-success">Make Puzzle</button>
+    </div>
+  </div>
+
+  <br><br>
+  <div class="card border-secondary mb-2 p-2 no-hover-card text-center">
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item">Want to practice chess? <a href="/chess-game/" class="stretched-link">Play chess online</a></li>
+    </ul>
+  </div>
+
+</div>
+
+<!-- Bootstrap Modal for alerts -->
+<div class="modal fade" id="alertModal" tabindex="-1" aria-labelledby="alertModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="alertModalLabel">Info</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="alertModalBody">
+        <!-- Alert message will be injected here -->
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal for Logs -->
+<div class="modal fade" id="logsModal" tabindex="-1" aria-labelledby="logsModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="logsModalLabel">Debug Logs</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="logsModalBody">
+        <!-- Logs will be injected here -->
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Include required JavaScript libraries -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+
+<!-- Custom script -->
+<script src="/assets/js/image-to-chessboard.js"></script>
+</main>
+
+
+    <!-- AddToAny JavaScript -->
+    <script async src="https://static.addtoany.com/menu/page.js"></script>
+    
+    <!-- Global Follow Component -->
+    <div class="container-fluid mt-5 mb-4">
+      <div class="row">
+        <div class="col-12">
+          <div class="card shadow-sm border-light no-hover-card">
+            <div class="card-body text-center">
+              <h5 class="card-title share-title">Follow Us</h5>
+              <!-- AddToAny Follow Buttons BEGIN -->
+              <div class="a2a_kit a2a_kit_size_32 a2a_follow mt-2">
+                <a class="a2a_button_facebook" href="https://www.facebook.com/people/onlinequicktool/61572458152777/"></a>
+                <a class="a2a_button_twitter" href="https://x.com/onlinequicktool"></a>
+                <a class="a2a_button_instagram" href="https://www.instagram.com/onlinequicktool/"></a>
+                <a class="a2a_button_youtube" href="https://www.youtube.com/@onlinequicktool"></a>
+                <a class="a2a_button_linkedin" href="https://www.linkedin.com/company/onlinequicktool/"></a>
+                <a class="a2a_button_tiktok" href="https://www.tiktok.com/@onlinequicktool"></a>
+              </div>
+              <!-- AddToAny Follow Buttons END -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Global Share Component -->
+    <div class="container-fluid mb-4">
+      <div class="row">
+        <div class="col-12">
+          <div class="card shadow-sm border-light no-hover-card">
+            <div class="card-body text-center">
+              <h5 class="card-title share-title">Share with friends</h5>
+              <!-- AddToAny BEGIN -->
+              <div class="a2a_kit a2a_kit_size_32 a2a_default_style mt-2">
+                <a class="a2a_button_facebook"></a>
+                <a class="a2a_button_twitter"></a>
+                <a class="a2a_button_linkedin"></a>
+                <a class="a2a_button_reddit"></a>
+                <a class="a2a_button_telegram"></a>
+                <a class="a2a_button_whatsapp"></a>
+                <a class="a2a_button_email"></a>
+                <a class="a2a_button_copy_link"></a>
+              </div>
+              <!-- AddToAny END -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    
+
+    
+  </body>
+  <footer class="bg-dark text-white mt-auto py-3">
+  <div class="container text-center">
+    <p class="mb-1">
+      &copy; <span id="currentYear"></span> onlinequicktool.com | <a href="/privacy-policy/" class="text-white text-decoration-none">Privacy Policy</a>
+    </p>
+    <p class="mb-1">
+      Made with <i class="fas fa-heart text-danger"></i> 
+    </p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('currentYear').textContent = new Date().getFullYear();
+</script>
+</html>

@@ -1,0 +1,4 @@
+use resourcesaver chrome extension
+https://onlinequicktool.com/image-to-chessboard/
+
+run http-server here
